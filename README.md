@@ -37,7 +37,7 @@ Dashboard displays insights & recommendations
 - Pavitha P
 - Ragasudha B
 - Rithivedha M
-- Shafia 
+- Shafiya beevi s
 
 ## 📅 Hackathon
 Hack Fest 2026
