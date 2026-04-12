@@ -1,0 +1,33 @@
+# ── Python ──────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+backend/venv/
+
+# ── Environment & Secrets ───────────────
+.env
+backend/.env
+*.env
+
+# ── Firebase (CRITICAL — never commit this) ──
+backend/firebase-credentials.json
+firebase-credentials.json
+*.json.key
+
+# ── OS files ────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ─────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── Logs ────────────────────────────────
+*.log
+logs/
