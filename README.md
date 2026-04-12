@@ -26,11 +26,12 @@ Dashboard displays insights & recommendations
 
 ## 🌿 Branches
 - main
-- frontend
-- backend
-- ai-model
-- dashboard
-- integration
+- dharshini
+- pavitha
+- ragasudha
+- rithivedha
+- rithivedha
+
 
 ## 👥 Team Members
 - Dharshini P
@@ -44,3 +45,26 @@ Hack Fest 2026
 
 ## 🎯 Goal
 To help small businesses make smarter, data-driven decisions using AI.
+
+
+
+
+
+
+
+## working flow in github:
+ EACH PERSON WORKS ON THEIR BRANCH:
+    git checkout feature-frontend
+    git add .
+    git commit -m "Added dashboard UI"
+    git push origin feature-frontend
+  
+  Keep Branch Updated:(FINAL WORKING MODEL MERGE INTO MAIN BRANCH)
+        git checkout main
+        git pull origin main
+        git checkout feature-frontend
+        git merge main
+  MERGE INTO MAIN: 
+        git checkout main
+        git merge feature-frontend
+        git push origin main
