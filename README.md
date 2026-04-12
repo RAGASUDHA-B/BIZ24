@@ -53,18 +53,18 @@ To help small businesses make smarter, data-driven decisions using AI.
 
 
 ## working flow in github:
- EACH PERSON WORKS ON THEIR BRANCH:
-    git checkout feature-frontend
-    git add .
-    git commit -m "Added dashboard UI"
-    git push origin feature-frontend
+ -EACH PERSON WORKS ON THEIR BRANCH:
+    -git checkout feature-frontend
+    -git add .
+    -git commit -m "Added dashboard UI"
+    -git push origin feature-frontend
   
-  Keep Branch Updated:(FINAL WORKING MODEL MERGE INTO MAIN BRANCH)
-        git checkout main
-        git pull origin main
-        git checkout feature-frontend
-        git merge main
-  MERGE INTO MAIN: 
-        git checkout main
-        git merge feature-frontend
-        git push origin main
+  -Keep Branch Updated:(FINAL WORKING MODEL MERGE INTO MAIN BRANCH)
+        -git checkout main
+        -git pull origin main
+        -git checkout feature-frontend
+        -git merge main
+  -MERGE INTO MAIN: 
+        -git checkout main
+        -git merge feature-frontend
+        -git push origin main
