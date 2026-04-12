@@ -3,6 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import PlainTextResponse
 import uvicorn
 from routes import webhook, products, inquiries, orders, insights
+from dotenv import load_dotenv
+load_dotenv()
 
 app = FastAPI(title="WhatsApp Sales Assistant API", version="1.0.0")
 
